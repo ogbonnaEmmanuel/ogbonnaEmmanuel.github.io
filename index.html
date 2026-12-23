@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ogbonna E. Justin</title>
+<meta name="description" content="Ogbonna E. Justin: front-end, WordPress and creative developer. I build websites that move well, load fast and work for everyone.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..900&family=Instrument+Sans:wght@400..700&display=swap">
+<style>
+:root{color-scheme:light;--pink:#ffb3d1;--ox:#43071e;--red:#ff3d1f;--butter:#ffe58a;--white:#fff;--disp:Anybody,"Arial Black",Impact,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--pink);color:var(--ox);font:17px/1.5 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h2{font:800 clamp(32px,5vw,56px)/1.02 var(--disp);margin:0 0 14px;text-wrap:balance}
+h3,p,ul{margin:0}p{max-width:60ch}
+a{color:inherit}
+.band{padding:clamp(56px,8vw,112px) max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+button,.btn{font:600 16px/1 "Instrument Sans",system-ui,sans-serif;min-height:46px;padding:0 20px;border:2px solid currentColor;border-radius:99px;background:none;color:inherit;cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{min-height:100svh;display:flex;flex-direction:column;padding:18px max(3vw,16px) 28px;gap:clamp(16px,3vh,32px);overflow:clip}
+nav{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;font-weight:600}
+nav a{text-decoration:none;padding:10px 0}nav a:hover{text-decoration:underline;text-underline-offset:5px}
+nav button{margin-left:auto;min-height:44px}
+.name{flex:1;margin:0;display:flex;flex-direction:column;justify-content:center;gap:clamp(10px,2vh,22px);touch-action:pan-y;cursor:ew-resize}
+.row{display:flex;justify-content:space-between;font-family:var(--disp);font-weight:850;font-size:15vw;line-height:.74;height:.74em;white-space:nowrap;user-select:none;-webkit-user-select:none;transform-origin:50% 100%}
+.row i{font-style:normal;display:block;flex:none;position:relative}
+.row.b{color:var(--red)}
+.foot{display:flex;flex-wrap:wrap;gap:18px 40px;justify-content:space-between;align-items:end}
+.foot p{font-size:clamp(18px,1.7vw,22px);line-height:1.35;max-width:36ch;font-weight:500}
+.foot div{display:flex;gap:10px;flex-wrap:wrap}
+.fill{background:var(--ox);color:var(--pink);border-color:var(--ox)}
+</style>
+<header class="hero" id="top">
+<nav aria-label="Main">
+<a href="#ease">Easing</a><a href="#build">Process</a><a href="#work">Experience</a><a href="#contact">Contact</a>
+<button id="motion" aria-pressed="false">Pause motion</button>
+</nav>
+<h1 class="name" aria-label="Ogbonna Justin"><span class="row a" aria-hidden="true">OGBONNA</span><span class="row b" aria-hidden="true">JUSTIN</span></h1>
+<div class="foot">
+<p>Front-end, WordPress and creative developer. I build websites that move well, load fast and work for everyone.</p>
+<div><a class="btn fill" href="#work">See my experience</a><a class="btn" href="mailto:eogbonna097@gmail.com">Email me</a></div>
+</div>
+</header>
+
+<style>
+#ease{background:var(--ox);color:var(--pink)}
+.lab{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);margin-top:36px;align-items:stretch}
+#curve{width:100%;display:block;touch-action:none;background:var(--red);border-radius:6px;max-height:560px}
+#curve .h{cursor:grab}#curve .h:focus-visible{outline:none}#curve .h:focus-visible circle{stroke:var(--butter);stroke-width:7}
+.stage{display:flex;flex-direction:column;justify-content:space-between;gap:26px}
+.lane{position:relative;height:clamp(58px,9vw,96px)}
+.lane i{position:absolute;top:0;left:0;height:100%;aspect-ratio:1;border-radius:50%}
+.lane .g{border:2px solid var(--pink);opacity:.38}.lane .m{background:var(--butter)}
+#bar{height:clamp(30px,4vw,44px);background:var(--pink);transform-origin:0 50%;width:80%;border-radius:4px}
+.spin{display:flex;gap:14px;justify-content:space-between}
+.spin i{width:clamp(30px,6vw,64px);aspect-ratio:1;background:var(--red);border-radius:6px}
+.pre{display:flex;flex-wrap:wrap;gap:8px}.pre button{padding:0 16px}
+.pre button[aria-pressed=true]{background:var(--butter);color:var(--ox);border-color:var(--butter)}
+.code{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.code code{flex:1 1 260px;font:15px/1.5 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+@media(max-width:760px){.lab{grid-template-columns:minmax(0,1fr)}#curve{max-height:400px}}
+</style>
+<section class="band" id="ease"><div class="in">
+<h2>Good motion is all in the curve</h2>
+<p>Drag the two handles. The outlined circles show where the ball is at equal moments in time: wide gaps are fast, tight gaps are slow.</p>
+<div class="lab">
+<svg id="curve" viewBox="0 0 400 440" role="group" aria-label="Easing curve editor">
+<g fill="none" stroke="#43071e">
+<path d="M60 340H340M60 100H340M60 340V100M340 340V100" stroke-opacity=".35" stroke-width="1.5"/>
+<path id="arms" stroke-width="2"/><path id="cv" stroke-width="9" stroke-linecap="round"/></g>
+<g class="h" id="h1" tabindex="0" role="button" aria-label="First handle. Use the arrow keys to move it."><circle r="30" fill="transparent"/><circle r="13" fill="#ffb3d1" stroke="#43071e" stroke-width="4"/></g>
+<g class="h" id="h2" tabindex="0" role="button" aria-label="Second handle. Use the arrow keys to move it."><circle r="30" fill="transparent"/><circle r="13" fill="#ffb3d1" stroke="#43071e" stroke-width="4"/></g>
+<circle id="dot" r="8" cx="60" cy="340" fill="#ffe58a"/>
+<text x="60" y="372" font-size="15" fill="#43071e">Start</text><text x="340" y="372" font-size="15" text-anchor="end" fill="#43071e">End</text>
+</svg>
+<div class="stage">
+<div class="lane" id="lane" aria-hidden="true"></div>
+<div id="bar" aria-hidden="true"></div>
+<div class="spin" id="spin" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="pre" id="pre" role="group" aria-label="Easing presets"></div>
+<div class="code"><code id="code">CustomEase.create("mine", "0.34,1.4,0.64,1")</code><button id="copy">Copy code</button></div>
+</div>
+</div>
+</div></section>
+
+<style>
+#build{background:var(--butter)}#build.live{height:480vh}
+#build:not(.live) .steps li{opacity:1}
+.pin{position:sticky;top:0;height:100svh;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(16px,4vw,64px);align-items:center;padding:28px max(5vw,16px);max-width:1400px;margin:auto}
+.steps{list-style:none;padding:0;margin-top:22px;display:grid;gap:16px}
+.steps li{opacity:.6;transition:opacity .3s}.steps li.on{opacity:1}
+.steps h3{font:750 22px/1.15 var(--disp);font-stretch:75%;transition:font-stretch .45s cubic-bezier(.3,1.5,.6,1)}
+.steps .on h3{font-stretch:125%}
+.steps p{font-size:16px;line-height:1.4}
+.view{height:min(74svh,640px);position:relative}
+.frame{position:absolute;left:50%;top:50%;width:760px;height:520px;overflow:hidden;background:#fff;border-radius:10px;box-shadow:0 0 0 3px var(--ox)}
+.size{position:absolute;left:50%;bottom:-4px;transform:translate(-50%,100%);font-weight:600;font-size:15px;white-space:nowrap}
+.site{position:absolute;inset:0;container-type:inline-size;background:#fff;color:#1c3b2a;font-size:16px;line-height:1.4;overflow:hidden}
+.site .top{display:flex;justify-content:space-between;align-items:center;padding:16px 24px;font-weight:700}
+.site .top b{border-radius:6px;padding:8px 12px;background:#1c3b2a;color:#fff;font-weight:600;font-size:14px}
+.site .main{display:grid;grid-template-columns:1fr 1fr;background:#ffa62b;align-items:center}
+.site .txt{padding:24px}
+.site strong{display:block;font:800 38px/1 var(--disp);margin-bottom:12px}
+.site .cta{display:inline-block;margin-top:14px;padding:11px 16px;background:#1c3b2a;color:#fff;font-weight:600;border-radius:6px}
+.site svg{display:block;width:100%;height:250px}
+.site .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:18px 24px}
+.site .cards div{background:#fff1d6;border-radius:8px;padding:16px;font-weight:600}
+.site .cards small{display:block;font-weight:400;font-size:14px}
+@container(max-width:520px){.site .main{grid-template-columns:1fr}.site svg{height:170px;order:-1}.site strong{font-size:32px}.site .cards{grid-template-columns:1fr;gap:8px;padding:14px}.site .cards div{padding:11px 14px}.site .txt{padding:16px}}
+.wire,.wire *{background:none!important;color:#43071e!important}
+.wire{background:#fff!important}
+.wire .top,.wire .main,.wire .txt,.wire .cards div,.wire .cta,.wire .top b{outline:1.5px dashed #43071e;outline-offset:-3px}
+.wire svg *{fill:none!important;stroke:#43071e!important;stroke-width:1.5!important}
+#scan{position:absolute;top:0;bottom:0;width:4px;margin-left:-2px;background:var(--red)}
+.site .foc{outline:4px solid #d6250a;outline-offset:3px}
+#note{position:absolute;right:12px;bottom:12px;background:var(--ox);color:#fff;border-radius:6px;padding:9px 13px;font-size:15px;font-weight:600;opacity:0}
+@media(max-width:800px){.pin{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);gap:18px;padding-block:20px 44px}
+.pin h2{font-size:30px;margin:0}.steps{margin-top:12px;grid-template-areas:"s"}.steps li{grid-area:s;opacity:0}.view{height:100%}}
+@media(prefers-reduced-motion:reduce){#build{height:auto}.pin{position:static;height:auto;padding-block:64px}.steps li{opacity:1;grid-area:auto}.steps{grid-template-areas:none}.view{height:560px}}
+</style>
+<section id="build"><div class="pin">
+<div><h2>From Figma file to finished page</h2>
+<ol class="steps" id="steps">
+<li class="on"><h3>Read the design</h3><p>Spacing, type and structure, before any code.</p></li>
+<li><h3>Build it exactly</h3><p>Clean HTML, SASS and JavaScript, or a custom WordPress theme.</p></li>
+<li><h3>Fit every screen</h3><p>One layout that rearranges itself. This is live CSS, not a picture.</p></li>
+<li><h3>Check everyone can use it</h3><p>Keyboard order, visible focus and colour contrast.</p></li>
+</ol></div>
+<div class="view" id="view"><div class="frame" id="frame">
+<div class="site wire" id="wire" aria-hidden="true"></div><div class="site" id="done" aria-hidden="true"></div><div id="scan"></div><div id="note"></div>
+</div><div class="size" id="size">Sample design</div></div>
+</div></section>
+
+<style>
+#work{background:var(--pink)}
+.tl{position:relative;margin:36px 0 30px}
+.years{display:flex;font-weight:600;font-size:15px;border-bottom:3px solid var(--ox)}
+.years span{flex:1;padding-bottom:8px}
+.track{height:clamp(34px,4.4vw,48px);margin-top:8px;position:relative;background:#ffffff59;border-radius:4px}
+.track b{position:absolute;inset-block:0;border-radius:4px;background:var(--ox);transform-origin:0 50%}
+.track.on b{background:var(--red)}
+.track span{position:absolute;top:50%;translate:0 -50%;font-weight:700;font-size:15px;white-space:nowrap}
+#head{position:absolute;top:0;bottom:-8px;width:3px;margin-left:-1.5px;background:var(--ox);pointer-events:none}
+#head output{position:absolute;bottom:-32px;left:0;background:var(--ox);color:#fff;border-radius:5px;padding:3px 10px;font-size:15px;font-weight:600;white-space:nowrap}
+#scrub{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.tl:has(#scrub:focus-visible){outline:3px solid var(--red);outline-offset:8px}
+.jobs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 28px;margin-top:64px}
+.jobs article{border-top:3px solid var(--ox);padding:16px 0 24px}
+.jobs h3{font:800 25px/1.05 var(--disp);font-stretch:75%;transition:font-stretch .5s cubic-bezier(.3,1.5,.6,1)}
+.jobs .on h3{font-stretch:115%}.jobs .on{border-top-width:12px;padding-top:7px;border-color:var(--red)}
+.jobs p{font-weight:600;margin:8px 0 12px;font-size:16px}
+.jobs ul{padding-left:18px;font-size:16px;line-height:1.42;display:grid;gap:7px}
+@media(max-width:1000px){.jobs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.jobs{grid-template-columns:minmax(0,1fr)}.years span:nth-child(even){font-size:0}}
+</style>
+<section class="band" id="work"><div class="in">
+<h2>Building for the web since 2018</h2>
+<p>Drag along the timeline to move through the years. Faded ends mark dates known only to the year.</p>
+<div class="tl" id="tl"><div class="years" id="years" aria-hidden="true"></div><div id="tracks" aria-hidden="true"></div>
+<div id="head" aria-hidden="true"><output id="when"></output></div>
+<input id="scrub" type="range" min="2018" max="2027" step="0.01" value="2026.9" aria-label="Career timeline year"></div>
+<div class="jobs" id="jobs"></div>
+</div></section>
+
+<style>
+#skills{background:var(--white)}
+.sk{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:6px 32px;padding:20px 0;border-top:2px solid var(--ox);align-items:baseline}
+.sk h3{font-size:17px}
+.sk p{max-width:none;display:flex;flex-wrap:wrap;gap:2px 26px;font:700 clamp(21px,2.5vw,31px)/1.25 var(--disp);font-stretch:78%}
+.sk span{transition:font-stretch .5s cubic-bezier(.3,1.6,.6,1),color .2s}
+.sk span:hover{font-stretch:125%;color:#d6250a}
+@media(max-width:700px){.sk{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="skills"><div class="in"><h2>What I work with</h2><div id="sk" style="margin-top:32px"></div></div></section>
+
+<style>
+#contact{background:var(--red);padding-bottom:28px}
+#contact .name{margin:0 0 36px}
+.mail{font:750 clamp(20px,4.4vw,52px)/1.1 var(--disp);font-stretch:80%;overflow-wrap:anywhere;text-underline-offset:.16em;text-decoration-thickness:.07em}
+.act{display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center;justify-content:space-between}
+#contact :focus-visible{outline-color:var(--ox)}
+footer{margin-top:clamp(48px,8vw,96px);display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;font-weight:500}
+</style>
+<section class="band" id="contact">
+<h2 class="name" aria-label="Let's talk"><span class="row a" aria-hidden="true">LET’S</span><span class="row" aria-hidden="true" style="color:var(--butter)">TALK</span></h2>
+<div class="act"><a class="mail" href="mailto:eogbonna097@gmail.com">eogbonna097@gmail.com</a><button class="fill" id="cpmail">Copy email address</button></div>
+<footer><span>Ogbonna E. Justin</span><span>Animated with GSAP, ScrollTrigger and CustomEase</span><a href="#top">Back to top</a></footer>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/CustomEase.min.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i), clamp=(a,b,v)=>Math.min(b,Math.max(a,v));
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+/* ---------- Content that repeats ---------- */
+const slice=(x,y,r)=>`<g class="fr"><circle cx="${x}" cy="${y}" r="${r}" fill="#ff6a13"/><circle cx="${x}" cy="${y}" r="${r*.88}" fill="#fff1d6"/>${[0,1,2,3,4,5,6,7].map(i=>`<path transform="rotate(${i*45} ${x} ${y})" d="M${x} ${y-r*.08}L${x-r*.28} ${y-r*.72}Q${x} ${y-r*.9} ${x+r*.28} ${y-r*.72}Z" fill="#ff8a1f"/>`).join('')}</g>`;
+const page=`<div class="top"><span>Sunday Citrus</span><b>Basket</b></div><div class="main"><div class="txt"><strong>Oranges picked on Friday</strong>At your door by the weekend.<br><span class="cta">Order a box</span></div><svg viewBox="0 0 380 250" preserveAspectRatio="xMidYMid slice">${slice(210,120,100)}${slice(75,195,62)}${slice(335,215,50)}</svg></div><div class="cards"><div>Small box<small>12 oranges</small></div><div>Family box<small>30 oranges</small></div><div>Juice box<small>50 oranges</small></div></div>`;
+$('wire').innerHTML=$('done').innerHTML=page;
+
+const jobs=[
+ {n:'Aximind Strategic Solutions',s:'Aximind',r:'Junior Web Developer',d:'Mar 2018 to 2019',a:2018.17,b:2020,fb:1,l:['Built responsive layouts and reusable front-end components','Supported WordPress customisation and maintenance','Worked in HTML5, CSS3, JavaScript and PHP']},
+ {n:'Programos Software Group',s:'Programos',r:'Front-End Developer',d:'Feb 2019 to Nov 2020',a:2019.08,b:2020.92,l:['Developed responsive interfaces and interactive features','Used PHP for dynamic features and backend integration','Improved browser compatibility across layouts']},
+ {n:'Zarttech',s:'Zarttech',r:'Front-End Developer / Web Developer',d:'Jan 2021 to Sep 2024',a:2021,b:2024.75,l:['Built and customised WordPress sites, themes and components','Turned Figma and Adobe designs into working interfaces','Integrated APIs and improved site performance']},
+ {n:'SIIRA',s:'SIIRA',r:'Front-End Developer / Software Developer',d:'2024 to present',a:2024,b:2027,fa:1,l:['Build responsive, interactive web applications','Create GSAP timelines and scroll-triggered effects','Develop backend features with PHP and Node.js','Optimise for accessibility and every screen size']}];
+const now=new Date(), today=now.getFullYear()+now.getMonth()/12, Y0=2018, Y1=Math.max(2027,Math.ceil(today+.01)), pc=y=>(y-Y0)/(Y1-Y0)*100;
+jobs[3].b=today; $('scrub').max=Y1; $('scrub').value=today;
+$('years').innerHTML=Array.from({length:Y1-Y0},(_,i)=>`<span>${Y0+i}</span>`).join('');
+$('tracks').innerHTML=jobs.map(j=>{
+ const w=pc(j.b)-pc(j.a), f=100/((j.b-j.a)), m=j.fb?`linear-gradient(90deg,#000 ${100-f}%,#0002)`:j.fa?`linear-gradient(90deg,#0002,#000 ${f}%)`:'none';
+ const lab=pc(j.b)>60?`right:${100-pc(j.a)+1}%`:`left:${pc(j.b)+1}%`;
+ return `<div class="track"><b style="left:${pc(j.a)}%;width:${w}%;-webkit-mask:${m};mask:${m}"></b><span style="${lab}">${j.s}</span></div>`}).join('');
+$('jobs').innerHTML=[...jobs].reverse().map(j=>`<article><h3>${j.n}</h3><p>${j.r}<br>${j.d}</p><ul>${j.l.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
+$('sk').innerHTML=Object.entries({'Animation':['GSAP','ScrollTrigger','Timelines','Custom easing','Micro-interactions'],'Front end':['JavaScript ES6+','HTML5','CSS3','SASS','PostCSS'],'WordPress':['Custom themes','Child themes','Divi','Custom post types','Hooks and filters'],'Back end':['PHP','Node.js','Go','REST APIs'],'Design':['Figma','Photoshop','Illustrator'],'Quality':['WCAG','ARIA','Core Web Vitals','Lazy loading','Cross-browser','Git']}).map(([k,v])=>`<div class="sk"><h3>${k}</h3><p>${v.map(x=>`<span>${x}</span>`).join('')}</p></div>`).join('');
+
+const copy=(b,t)=>b.addEventListener('click',async()=>{const o=b.dataset.o||(b.dataset.o=b.textContent);try{await navigator.clipboard.writeText(t());b.textContent='Copied'}catch{b.textContent='Select the text to copy'}setTimeout(()=>b.textContent=o,1600)});
+copy($('copy'),()=>$('code').textContent); copy($('cpmail'),()=>'eogbonna097@gmail.com');
+
+/* ---------- Career scrubber ---------- */
+const tracks=[...document.querySelectorAll('.track')], cards=[...document.querySelectorAll('.jobs article')].reverse();
+const M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const seek=y=>{y=clamp(Y0,today,y);$('head').style.left=pc(y)+'%';$('when').style.translate=`${-pc(y)}% 0`;const k=Math.floor(y+1e-6);$('when').textContent=M[clamp(0,11,Math.floor((y-k)*12+1e-6))]+' '+k;
+ jobs.forEach((j,i)=>{const on=y>=j.a&&y<=j.b+.001;tracks[i].classList.toggle('on',on);cards[i].classList.toggle('on',on)})};
+let touched=false; $('scrub').addEventListener('input',e=>{touched=true;seek(+e.target.value)}); seek(today);
+
+/* ---------- The process frame ---------- */
+const fr={w:760,p:calm?1:0}, frame=$('frame');
+const place=()=>{const v=$('view'),W=v.clientWidth,H=v.clientHeight-28,big=Math.max(760,Math.min(W,900));
+ const w=big+(320-big)*fr.p, h=520+80*fr.p, k=Math.min(1,W/w,H/h);
+ frame.style.width=w+'px';frame.style.height=h+'px';frame.style.transform=`translate(-50%,-50%) scale(${k})`;
+ $('size').textContent=`Sample design, ${Math.round(w)} pixels wide`;$('size').style.bottom='4px'};
+if(calm)fr.p=0;
+const roF=new ResizeObserver(place);roF.observe($('view'));
+const lum=c=>{const a=c.match(/[\d.]+/g).slice(0,3).map(v=>(v/=255)<=.03928?v/12.92:((v+.055)/1.055)**2.4);return a[0]*.2126+a[1]*.7152+a[2]*.0722};
+const ratio=(a,b)=>{const x=lum(a),y=lum(b);return((Math.max(x,y)+.05)/(Math.min(x,y)+.05)).toFixed(1)};
+const foc=[['.top b','Basket button'],['.cta','Order button'],['.txt strong','Headline',1]].map(([s,n,t])=>{const e=$('done').querySelector(s),c=getComputedStyle(e),bg=t?getComputedStyle($('done').querySelector('.main')).backgroundColor:c.backgroundColor;return{e,t,m:`${n}: contrast ${ratio(c.color,bg)} to 1`}});
+const reveal=p=>{const q=p*100;$('done').style.clipPath=`inset(0 ${100-q}% 0 0)`;$('scan').style.left=q+'%';$('scan').style.opacity=p>0&&p<1?1:0};
+reveal(calm?1:0);
+
+/* ---------- Motion ---------- */
+if(window.gsap&&window.ScrollTrigger&&window.CustomEase){
+gsap.registerPlugin(ScrollTrigger,CustomEase);
+let off=false; const loops=[]; if(!calm)$('build').classList.add('live');
+
+/* Stretchy lettering: every row always fills its width exactly. The letter
+   under the pointer widens along the font's width axis; the rest give way. */
+const rowsReady=[];
+const stretch=(row,hShare)=>{
+ const L=[...row.textContent].map(c=>{const i=document.createElement('i');i.textContent=c;return i});row.replaceChildren(...L);
+ const st=L.map(()=>({w:.4})); let min=[],mid=[],max=[],W=0;
+ const wd=(i,t)=>t<.5?min[i]+(mid[i]-min[i])*t*2:mid[i]+(max[i]-mid[i])*(t*2-1);
+ const at=v=>{L.forEach(e=>e.style.fontVariationSettings=`"wdth" ${v}`);return L.map(e=>e.getBoundingClientRect().width)};
+ let fs=100;
+ const draw=()=>{let a=-2,b=2;for(let n=0;n<18;n++){const m=(a+b)/2;st.reduce((s,o,i)=>s+wd(i,clamp(0,1,o.w+m)),0)>W?b=m:a=m}
+  st.forEach((o,i)=>L[i].style.fontVariationSettings=`"wdth" ${(50+100*clamp(0,1,o.w+a)).toFixed(1)}`)};
+ const fit=()=>{row.style.fontSize='100px';
+  const g=document.createElement('canvas').getContext('2d');g.font='850 100px '+getComputedStyle(row).fontFamily;const m=g.measureText('H'),cap=m.actualBoundingBoxAscent/100;
+  row.style.height=row.style.lineHeight=cap+'em';L.forEach(e=>e.style.top=(cap-(m.fontBoundingBoxAscent-m.fontBoundingBoxDescent)/100)/2+'em');min=at(50);mid=at(100);max=at(150);W=row.clientWidth;
+  const tot=t=>L.reduce((s,_,i)=>s+wd(i,t),0);
+  fs=clamp(W/tot(.62),W/tot(.1),innerHeight*hShare/.74/100);row.style.fontSize=fs*100+'px';
+  [min,mid,max]=[min,mid,max].map(a=>a.map(v=>v*fs));draw()};
+ const focus=(x,amp=1,dur=.5)=>gsap.to(st,{w:i=>{const c=(i+.5)/L.length;return .1+amp*Math.exp(-(((x-c)*L.length/1.25)**2))},duration:dur,ease:'power3.out',overwrite:true,onUpdate:draw});
+ const rest=()=>gsap.to(st,{w:.4,duration:1.7,ease:'elastic.out(1,.32)',stagger:{each:.025,from:'center'},overwrite:true,onUpdate:draw});
+ fit(); return{row,fit,focus,rest};
+};
+const wave=(r,delay)=>{const o={x:-.3};const t=gsap.to(o,{x:1.3,duration:2.4,ease:'sine.inOut',delay,repeat:-1,repeatDelay:2.6,onUpdate:()=>r.focus(o.x,1,.35)});loops.push(t);return t};
+const boot=()=>{
+ const A=stretch(document.querySelector('.row.a'),.29),B=stretch(document.querySelector('.row.b'),.29),[C,D]=[...document.querySelectorAll('#contact .row')].map(r=>stretch(r,.27));
+ rowsReady.push(A,B,C,D);
+ let lastW=innerWidth;const roR=new ResizeObserver(()=>{if(innerWidth!==lastW){lastW=innerWidth;rowsReady.forEach(r=>r.fit())}});roR.observe(document.body);
+ [[document.querySelector('.hero .name'),[A,B]],[document.querySelector('#contact .name'),[C,D]]].forEach(([el,rs],n)=>{
+  const ws=calm?[]:rs.map((r,i)=>wave(r,1.4+i*.35+n));
+  const move=e=>{ws.splice(0).forEach(w=>{w.kill();loops.splice(loops.indexOf(w),1)});rs.forEach(r=>{const b=r.row.getBoundingClientRect(),near=e.clientY>b.top-14&&e.clientY<b.bottom+14;r.focus((e.clientX-b.left)/b.width,near?1:.45)})};
+  el.addEventListener('pointermove',move);el.addEventListener('pointerdown',move);
+  el.addEventListener('pointerleave',()=>rs.forEach(r=>r.rest()));
+ });
+ if(!calm){
+  gsap.from('.hero .row',{scaleY:.06,duration:1.5,ease:'elastic.out(1,.45)',stagger:.12,
+   onComplete(){gsap.to('.hero .name',{scaleY:.25,transformOrigin:'50% 100%',ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}})}});
+  gsap.from('#contact .row',{scaleY:.1,ease:'none',scrollTrigger:{trigger:'#contact',start:'top bottom',end:'top 25%',scrub:.6}});
+ }
+ ScrollTrigger.refresh();
+};
+Promise.race([document.fonts.load('850 100px Anybody').then(()=>document.fonts.ready),new Promise(r=>setTimeout(r,3000))]).then(boot,boot);
+
+/* Easing lab */
+const P={a:.34,b:1.4,c:.64,d:1}, X=v=>60+v*280, Yy=v=>340-v*240, N=13;
+$('lane').innerHTML='<i class="g"></i>'.repeat(N)+'<i class="m"></i>';
+const ghosts=[...document.querySelectorAll('.lane .g')], ball=document.querySelector('.lane .m');
+const run={t:0}; let ease=t=>t;
+const paint=()=>{const lw=$('lane').clientWidth-$('lane').clientHeight, t=run.t, v=ease(t);
+ ball.style.transform=`translateX(${(.1+v*.8)*lw}px)`;$('bar').style.transform=`scaleX(${Math.max(.02,.15+v*.85)})`;
+ [...$('spin').children].forEach((e,i)=>e.style.transform=`rotate(${ease(clamp(0,1,t*1.5-i*.1))*180}deg)`);
+ $('dot').setAttribute('cx',X(t));$('dot').setAttribute('cy',Yy(v))};
+const update=()=>{const f=v=>+v.toFixed(2);P.a=clamp(0,1,P.a);P.c=clamp(0,1,P.c);const s=[P.a,P.b,P.c,P.d].map(f).join(',');ease=CustomEase.create('mine',s);
+ $('cv').setAttribute('d',`M60 340C${X(P.a)} ${Yy(P.b)} ${X(P.c)} ${Yy(P.d)} 340 100`);
+ $('arms').setAttribute('d',`M60 340L${X(P.a)} ${Yy(P.b)}M340 100L${X(P.c)} ${Yy(P.d)}`);
+ $('h1').setAttribute('transform',`translate(${X(P.a)} ${Yy(P.b)})`);$('h2').setAttribute('transform',`translate(${X(P.c)} ${Yy(P.d)})`);
+ $('code').textContent=`CustomEase.create("mine", "${s}")`;
+ const lw=$('lane').clientWidth-$('lane').clientHeight;ghosts.forEach((g,i)=>g.style.transform=`translateX(${(.1+ease(i/(N-1))*.8)*lw}px)`);paint()};
+const presets={Smooth:[.65,0,.35,1],Snap:[.16,1,.3,1],Overshoot:[.34,1.4,.64,1],'Wind up':[.5,-.35,.3,1.3],Linear:[.33,.33,.67,.67]};
+$('pre').innerHTML=Object.keys(presets).map(k=>`<button aria-pressed="${k==='Overshoot'}">${k}</button>`).join('');
+const mark=b=>[...$('pre').children].forEach(x=>x.setAttribute('aria-pressed',x===b));
+$('pre').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;mark(b);const[a,q,c,d]=presets[b.textContent];gsap.to(P,{a,b:q,c,d,duration:calm?0:.9,ease:'elastic.out(1,.6)',overwrite:true,onUpdate:update,onComplete:update})});
+[['h1','a','b'],['h2','c','d']].forEach(([id,x,y])=>{const h=$(id),set=(u,v)=>{gsap.killTweensOf(P);P[x]=clamp(0,1,u);P[y]=clamp(-.35,1.35,v);mark();update()};
+ h.addEventListener('pointerdown',e=>{h.setPointerCapture(e.pointerId);e.preventDefault();h.focus({focusVisible:false})});
+ h.addEventListener('pointermove',e=>{if(!h.hasPointerCapture(e.pointerId))return;const p=new DOMPoint(e.clientX,e.clientY).matrixTransform($('curve').getScreenCTM().inverse());set((p.x-60)/280,(340-p.y)/240)});
+ h.addEventListener('keydown',e=>{const d={ArrowLeft:[-.02,0],ArrowRight:[.02,0],ArrowUp:[0,.03],ArrowDown:[0,-.03]}[e.key];if(d){e.preventDefault();set(P[x]+d[0],P[y]+d[1])}})});
+const roL=new ResizeObserver(update);roL.observe($('lane'));update();
+if(calm){run.t=1;paint()}else{
+ const t=gsap.to(run,{t:1,duration:1.5,ease:'none',repeat:-1,yoyo:true,repeatDelay:.5,onUpdate:paint,paused:true});loops.push(t);
+ ScrollTrigger.create({trigger:'#ease',onToggle:s=>s.isActive&&!off?t.play():t.pause()});
+}
+
+/* Design to page, tied to scroll */
+if(!calm){
+ const steps=[...$('steps').children],small=matchMedia('(max-width:800px)');
+ const st={r:0};
+ const setStep=n=>steps.forEach((l,i)=>l.classList.toggle('on',i===n));
+ const chk=n=>{foc.forEach((f,i)=>f.e.classList.toggle('foc',i===n&&!f.t));const f=foc[n];$('note').style.opacity=f?1:0;if(f)$('note').textContent=f.m};
+ gsap.timeline({defaults:{ease:'none'},scrollTrigger:{trigger:'#build',start:'top top',end:'bottom bottom',scrub:.5},
+  onUpdate(){const t=this.time();setStep(t<.7?0:t<2.1?1:t<3.7?2:3);chk(t<3.8?-1:t<4.25?0:t<4.7?1:2)}})
+  .to(st,{r:1,duration:1.3,onUpdate:()=>reveal(st.r)},.7)
+  .from('#done .fr',{scale:0,rotation:-200,transformOrigin:'50% 50%',duration:.7,stagger:.12,ease:'back.out(1.6)'},1.2)
+  .to(fr,{p:1,duration:1.4,ease:'power1.inOut',onUpdate:place},2.2)
+  .to({},{duration:1.5},3.7);
+ /* Career bars and playhead */
+ gsap.from('.track b',{scaleX:0,ease:'power2.out',stagger:.15,scrollTrigger:{trigger:'#tl',start:'top 95%',end:'top 45%',scrub:.5}});
+ const y={v:Y0};gsap.to(y,{v:today,ease:'none',immediateRender:false,onUpdate:()=>{if(!touched){seek(y.v);$('scrub').value=y.v}},scrollTrigger:{trigger:'#tl',start:'top 75%',end:'top 15%',scrub:.5}});
+}else $('motion').hidden=true;
+$('motion').addEventListener('click',e=>{off=!off;loops.forEach(l=>off?l.pause():l.play());e.target.textContent=off?'Play motion':'Pause motion';e.target.setAttribute('aria-pressed',off)});
+}else reveal(1);
+}
+</script>
+</body>
+</html>
